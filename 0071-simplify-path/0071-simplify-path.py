@@ -1,11 +1,8 @@
-class Solution(object):
-    def simplifyPath(self, path):
-        """
-        :type path: str
-        :rtype: str
-        """
+class Solution:
+    def simplifyPath(self, path: str) -> str:
         path=path.split("/")
         st=[]
+        print(path)
         for ch in path:
             if ch=="" or ch==".":
                 continue
@@ -14,4 +11,6 @@ class Solution(object):
                     st.pop()
             else:
                 st.append(ch)
-        return ("/"+"/".join(st))
+        print(st)
+        return "/" + "/".join(st)
+        
